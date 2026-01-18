@@ -1,4 +1,4 @@
-# Single Responsibility Principle(S - SOLID)
+# S - Single Responsibility Principle(SOLID)
 
 S in SOLID stands for: Single Responsibility Principle (SRP)  
 __Meaning:__ A class should have only one reason to change  
